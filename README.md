@@ -64,5 +64,5 @@ Verified successful ICMP reachability (`ping`) between workstations in **VLAN 10
 
 ## How to Run This Lab
 1. Install **Cisco Packet Tracer** (version 8.0 or newer).
-2. Download from this repository and open it.
+2. Download 'vlan-intervlan-dhcp-lab.pkt' from this repository and open it.
 3. Click **Fast Forward Time** (`Alt + D`) twice to allow Spanning Tree Protocol (STP) and DHCP leases to converge, then test connectivity between endpoints.
